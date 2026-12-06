@@ -1,5 +1,9 @@
 # SenangWebs Chatbot (SWC)
 
+<!-- README translations -->
+[English](README.md) | [Bahasa Melayu](README.ms.md) | [Español](README.es.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [日本語](README.ja.md) | [Português (Brasil)](README.pt-BR.md) | [한국어](README.ko.md) | [العربية](README.ar.md) | [हिन्दी](README.hi.md)
+<!-- /README translations -->
+
 An embeddable JavaScript chatbot with keyword conversations, OpenRouter-compatible AI, and hybrid routing. It ships a UMD JavaScript bundle and a separate stylesheet, with modern and classic layouts.
 
 ![SenangWebs Chatbot Preview](https://raw.githubusercontent.com/a-hakim/senangwebs-chatbot/master/swc_preview.png)
